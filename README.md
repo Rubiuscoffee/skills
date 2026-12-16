@@ -1,5 +1,7 @@
 # perf-skills
 
+[![skills.sh](https://skills.sh/b/Rubiuscoffee/perf-skills)](https://skills.sh/Rubiuscoffee/perf-skills)
+
 Autonomous performance engineering skills for AI coding agents — built around **deterministic oracles**, **anti-cheating guardrails**, **adaptive read-only auditing**, and **hardware/bundle floor proofs**.
 
 Compatible with **Claude Code**, **Cursor**, **Codex**, **Antigravity**, **Windsurf**, and **GitHub Copilot** via the [skills.sh](https://skills.sh) ecosystem.
