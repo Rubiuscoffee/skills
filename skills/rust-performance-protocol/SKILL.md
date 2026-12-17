@@ -5,7 +5,7 @@ description: >
   Criterion anti-cheating guardrails, hardware/algorithmic floor proofs,
   differential correctness checks, adaptive read-only profiling, and
   multi-stage benchmarking for Rust crates and WASM targets. Use when asked to
-  optimize Rust code, speed up hot paths, beat competing crates, run rigorous
+  optimize Rust code, speed up hot paths, beat reference baselines, run rigorous
   Criterion benchmarks, eliminate allocations, or prove performance limits. Do
   NOT trigger on simple syntax questions or trivial bug fixes.
 ---
