@@ -22,6 +22,9 @@ npx skills add Rubiuscoffee/skills --skill rust-performance-protocol
 
 # Next.js 16 + React 19 performance optimization protocol (Turbopack analyze + Floor Proofs)
 npx skills add Rubiuscoffee/skills --skill nextjs-performance-protocol
+
+# Three.js & WebGL/WebGPU performance optimization protocol (renderer.info + Visual Parity + Floor Proofs)
+npx skills add Rubiuscoffee/skills --skill threejs-performance-protocol
 ```
 
 ## Why These Skills Exist
@@ -33,7 +36,7 @@ Most optimization prompts fail in one of two ways:
 
 Every skill in this repository solves both failure modes with four mechanisms:
 
-- **Deterministic Oracles**: Real `--release` `criterion` benchmarks for Rust; native Next.js 16 `next build --analyze` + `next analyze export` (`.jsonl`) for Next.js.
+- **Deterministic Oracles**: Real `--release` `criterion` benchmarks for Rust; native Next.js 16 `next build --analyze` + `next analyze export` (`.jsonl`) for Next.js; production `renderer.info`, frame-time `p50/p95/p99`, TTFF, VRAM leak checks, and desktop/mobile visual parity screenshots for Three.js.
 - **Strict Anti-Cheating**: Audits `git diff` on tests, benchmarks, and config files; flags suspicious `> 100x` or $O(1)$ scaling bugs; forbids `-C target-cpu=native` cheating, `next dev` measurements, and placebo memoization.
 - **Prove the Floor**: An agent cannot give up early or hallucinate impossibility — it must either hit the target or prove the physical/algorithmic/bundle lower bound using measured data.
 - **One Change per Pass + Revert on Regression**: Atomic iterations tracked in a **Tried-and-Rejected Ledger** so agents never oscillate or stack broken refactors.
@@ -44,6 +47,7 @@ Every skill in this repository solves both failure modes with four mechanisms:
 | --- | --- | --- | --- |
 | [`rust-performance-protocol`](skills/rust-performance-protocol/SKILL.md) | Rust crates & WASM | `criterion --release`, `cargo clippy -D warnings`, differential parity tests | No `benches/`/`tests/` edits, no `unsafe` by default, suspicious `> 100x` audit, no `target-cpu=native` |
 | [`nextjs-performance-protocol`](skills/nextjs-performance-protocol/SKILL.md) | Next.js 16, React 19, TypeScript | `next build --analyze`, `next analyze export`, `tsc`, linter | No UI/a11y/validation deletion, no `any`/`@ts-ignore`/`*-disable`, no `next dev` benchmarks |
+| [`threejs-performance-protocol`](skills/threejs-performance-protocol/SKILL.md) | Three.js, WebGL & WebGPU | `renderer.info`, TTFF, idle/stress `p50/p95/p99` frame time, leak delta, screenshots | No silent DPR/shadow/material downgrade, zero coplanar Z-fighting, `0` unmount VRAM leaks, production builds only |
 
 ## Real-World Run: `rust-performance-protocol`
 
