@@ -1,6 +1,6 @@
 # skills
 
-[![skills.sh](https://skills.sh/b/Rubiuscoffee/skills)](https://skills.sh/Rubiuscoffee/skills)
+[![skills.sh](https://skills.sh/b/brntf/skills)](https://skills.sh/brntf/skills)
 
 Autonomous performance engineering skills for AI coding agents — built around **deterministic oracles**, **anti-cheating guardrails**, **adaptive read-only auditing**, and **hardware/bundle floor proofs**.
 
@@ -11,20 +11,20 @@ Compatible with **Claude Code**, **Cursor**, **Codex**, **Antigravity**, **Winds
 Install all skills in this repository:
 
 ```bash
-npx skills add Rubiuscoffee/skills
+npx skills add brntf/skills
 ```
 
 Or install a single skill:
 
 ```bash
 # Rust performance optimization protocol (Criterion + Floor Proofs)
-npx skills add Rubiuscoffee/skills --skill rust-performance-protocol
+npx skills add brntf/skills --skill rust-performance-protocol
 
 # Next.js 16 + React 19 performance optimization protocol (Turbopack analyze + Floor Proofs)
-npx skills add Rubiuscoffee/skills --skill nextjs-performance-protocol
+npx skills add brntf/skills --skill nextjs-performance-protocol
 
 # Three.js & WebGL/WebGPU performance optimization protocol (renderer.info + Visual Parity + Floor Proofs)
-npx skills add Rubiuscoffee/skills --skill threejs-performance-protocol
+npx skills add brntf/skills --skill threejs-performance-protocol
 ```
 
 ## Why These Skills Exist
